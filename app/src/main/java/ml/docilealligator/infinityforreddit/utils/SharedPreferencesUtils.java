@@ -485,6 +485,7 @@ public class SharedPreferencesUtils {
     public static final String HIDE_COMMENT_AWARDS_LEGACY = "hide_comment_awards";
     public static final String IMMERSIVE_INTERFACE_IGNORE_NAV_BAR_KEY_LEGACY = "immersive_interface_ignore_nav_bar";
     public static final String SHOW_FEWER_TOOLBAR_OPTIONS_THRESHOLD = "show_fewer_toolbar_options_threshold";
+    public static final String INCOGNITO_KEYBOARD = "incognito_keyboard";
 
     //Current account
     public static final String APPLICATION_ONLY_ACCESS_TOKEN_LEGACY = "app_only_access_token";

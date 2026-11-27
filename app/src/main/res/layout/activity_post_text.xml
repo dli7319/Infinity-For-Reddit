@@ -195,7 +195,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content" />
 
-                <EditText
+                <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                     android:id="@+id/post_title_edit_text_post_text_activity"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -208,7 +208,7 @@
                     android:textStyle="bold"
                     android:fontFamily="?attr/title_font_family" />
 
-                <EditText
+                <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                     android:id="@+id/post_text_content_edit_text_post_text_activity"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"

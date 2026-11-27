@@ -82,7 +82,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/name_text_input_edit_text_customize_comment_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -196,7 +196,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/exclude_strings_text_input_edit_text_customize_comment_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -254,7 +254,7 @@
                             android:layout_marginStart="16dp"
                             style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                            <com.google.android.material.textfield.TextInputEditText
+                            <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                                 android:id="@+id/exclude_users_text_input_edit_text_customize_comment_filter_activity"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -321,7 +321,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/min_vote_text_input_edit_text_customize_comment_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -356,7 +356,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/max_vote_text_input_edit_text_customize_comment_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"

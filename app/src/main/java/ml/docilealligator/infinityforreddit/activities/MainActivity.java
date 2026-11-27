@@ -421,10 +421,7 @@ public class MainActivity extends BaseActivity implements SortTypeSelectionCallb
         }
 
         if (mInternalSharedPreferences.getInt(SharedPreferencesUtils.CURRENT_VERSION, 1) < BuildConfig.VERSION_CODE && savedInstanceState == null) {
-            /*ImportantInfoBottomSheetFragment fragment = new ImportantInfoBottomSheetFragment();
-            fragment.setCancelable(false);
-            fragment.show(getSupportFragmentManager(), fragment.getTag());*/
-            NewFeaturesActivity.Companion.startNewFeaturesActivity(this);
+            mInternalSharedPreferences.edit().putInt(SharedPreferencesUtils.CURRENT_VERSION, BuildConfig.VERSION_CODE).apply();
         }
 
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {

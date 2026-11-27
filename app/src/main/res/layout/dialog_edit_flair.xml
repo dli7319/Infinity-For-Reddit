@@ -3,7 +3,7 @@
     android:orientation="vertical" android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <EditText
+    <ml.docilealligator.infinityforreddit.views.IncognitoEditText
         android:id="@+id/flair_edit_text_edit_flair_dialog"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

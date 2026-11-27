@@ -36,7 +36,7 @@
                 android:textColor="?attr/primaryTextColor"
                 android:fontFamily="?attr/font_family" />
 
-            <EditText
+            <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                 android:id="@+id/color_edit_text_color_picker"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"

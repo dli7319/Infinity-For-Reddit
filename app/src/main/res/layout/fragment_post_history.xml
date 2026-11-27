@@ -102,7 +102,7 @@
             android:paddingEnd="16dp"
             android:paddingBottom="4dp">
 
-            <com.google.android.material.textfield.TextInputEditText
+            <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                 android:id="@+id/read_posts_limit_text_input_edit_text_post_history_fragment"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

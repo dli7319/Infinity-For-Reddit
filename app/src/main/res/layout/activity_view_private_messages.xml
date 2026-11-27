@@ -50,7 +50,7 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal">
 
-                <EditText
+                <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                     android:id="@+id/edit_text_view_private_messages_activity"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"

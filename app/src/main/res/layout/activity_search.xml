@@ -25,7 +25,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="16dp">
 
-                <EditText
+                <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                     android:id="@+id/search_edit_text_search_activity"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"

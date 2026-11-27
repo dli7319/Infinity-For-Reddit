@@ -16,7 +16,7 @@
         app:hintTextColor="?attr/primaryTextColor"
         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-        <com.google.android.material.textfield.TextInputEditText
+        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
             android:id="@+id/edit_text_insert_link_dialog"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -39,7 +39,7 @@
         app:hintTextColor="?attr/primaryTextColor"
         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-        <com.google.android.material.textfield.TextInputEditText
+        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
             android:id="@+id/edit_link_insert_link_dialog"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

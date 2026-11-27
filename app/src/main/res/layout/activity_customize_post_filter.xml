@@ -84,7 +84,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/name_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -452,7 +452,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/title_excludes_strings_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -486,7 +486,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/title_contains_strings_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -540,7 +540,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/title_excludes_regex_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -574,7 +574,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/title_contains_regex_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -632,7 +632,7 @@
                             android:layout_marginStart="16dp"
                             style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                            <com.google.android.material.textfield.TextInputEditText
+                            <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                                 android:id="@+id/excludes_subreddits_text_input_edit_text_customize_post_filter_activity"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -684,7 +684,7 @@
                             android:layout_marginStart="16dp"
                             style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                            <com.google.android.material.textfield.TextInputEditText
+                            <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                                 android:id="@+id/contains_subreddits_text_input_edit_text_customize_post_filter_activity"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -754,7 +754,7 @@
                             android:layout_marginStart="16dp"
                             style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                            <com.google.android.material.textfield.TextInputEditText
+                            <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                                 android:id="@+id/excludes_users_text_input_edit_text_customize_post_filter_activity"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -806,7 +806,7 @@
                             android:layout_marginStart="16dp"
                             style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                            <com.google.android.material.textfield.TextInputEditText
+                            <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                                 android:id="@+id/contains_users_text_input_edit_text_customize_post_filter_activity"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -873,7 +873,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/excludes_flairs_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -907,7 +907,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/contains_flairs_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -961,7 +961,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/exclude_domains_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -995,7 +995,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/contain_domains_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -1049,7 +1049,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/min_vote_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -1084,7 +1084,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/max_vote_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -1139,7 +1139,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/min_comments_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -1174,7 +1174,7 @@
                         android:paddingEnd="16dp"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-                        <com.google.android.material.textfield.TextInputEditText
+                        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
                             android:id="@+id/max_comments_text_input_edit_text_customize_post_filter_activity"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"

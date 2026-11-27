@@ -197,7 +197,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="1dp" />
 
-            <EditText
+            <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                 android:id="@+id/post_title_edit_text_submit_crosspost_activity"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

@@ -27,7 +27,7 @@
         android:paddingEnd="16dp"
         style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-        <com.google.android.material.textfield.TextInputEditText
+        <ml.docilealligator.infinityforreddit.views.IncognitoTextInputEditText
             android:id="@+id/text_input_edit_text_edit_post_or_comment_filter_name_of_usage_dialog"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

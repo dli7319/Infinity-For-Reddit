@@ -202,7 +202,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content">
 
-                    <EditText
+                    <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                         android:id="@+id/post_title_edit_text_post_link_activity"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
@@ -230,7 +230,7 @@
 
                 </LinearLayout>
 
-                <EditText
+                <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                     android:id="@+id/post_link_edit_text_post_link_activity"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
@@ -243,7 +243,7 @@
                     android:textSize="?attr/content_font_18"
                     android:fontFamily="?attr/content_font_family" />
 
-                <EditText
+                <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                     android:id="@+id/post_content_edit_text_post_link_activity"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"

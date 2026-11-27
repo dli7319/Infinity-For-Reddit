@@ -91,7 +91,7 @@
 
                 </LinearLayout>
 
-                <EditText
+                <ml.docilealligator.infinityforreddit.views.IncognitoEditText
                     android:id="@+id/comment_comment_edit_text"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
