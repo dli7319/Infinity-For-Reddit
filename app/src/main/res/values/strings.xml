@@ -1495,13 +1495,7 @@
     <string name="go_to_settings">Settings</string>
 
     <string name="welcome_to_infinity">Welcome to Infinity for Reddit, your gateway to a whole new dimension of Reddit browsing!</string>
-    <string name="subscription_prompt">Before you dive into the countless possibilities this app offers,
-        I want to be upfront and transparent about a significant change I\'ve implemented to ensure the best possible service for you.
-        \n\nFrom now on, you will need a monthly subscription to access the Reddit API within Infinity for Reddit and
-        this is because Reddit has started charging for API access since July 1st, 2023.
-        \n\nAll the tiers work the same. If you want to support Infinity, you can subscribe to a higher tier.
-        Most of the money from the lowest tier goes to Reddit.
-    </string>
+    <string name="subscription_prompt"></string>
     <string name="monthly">Monthly</string>
     <string name="yearly">Yearly</string>
     <string name="weekly">Weekly</string>
@@ -1517,7 +1511,7 @@
     <string name="billing_error_user_canceled">Transaction was canceled by the user.</string>
     <string name="subscription_plan_description_monthly">Bronze</string>
     <string name="subscription_plan_description_monthly_399">Silver</string>
-    <string name="subscription_plan_description_monthly_499">Gold - Perfect Choice!</string>
+    <string name="subscription_plan_description_monthly_499">Gold</string>
     <string name="subscription_plan_description_monthly_699">Platinum</string>
     <string name="subscription_plan_description_monthly_899">Diamond</string>
     <string name="subscription_plan_description_monthly_999">Infinity</string>
@@ -1534,11 +1528,7 @@
 
     <string name="i_understand">I understand</string>
     <string name="whats_new_in">What’s New in %1$s?</string>
-    <string name="whats_new_changelogs">We’re sorry for the inconvenience, but due to changes in the platform’s service policy, a premium subscription is now required to use Infinity.
-        \n\nWe understand this change may be disappointing, especially for those who have been using the app for free, and we sincerely apologize.
-        \n\nThe good news is that you can start with a 7-day free trial to continue enjoying Infinity. Simply tap Subscribe in the app to get started.
-        \n\nThank you for your patience, understanding, and continued support. ❤️
-    </string>
+    <string name="whats_new_changelogs">Bug fixes and improvements.</string>
     <string name="important_info_post_comments_rework_join_subreddit">Click here to join r/Infinity_For_Reddit</string>
 
     <string name="add_to_comment_filter">Add to Comment Filter</string>
